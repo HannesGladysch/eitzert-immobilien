@@ -1,10 +1,78 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Lilli Eitzert Immobilien</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:wght@300;700&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400&display=swap">
 <style>
 /* Layout: Nachbau der bestehenden Seite – weißer Grund, Logo links, Navigation oben,
    vollbreite Bänder (Grau / Rosé / Dunkelblau), Inhalt in 980px-Spalte. Bewusst nur ein (helles) Erscheinungsbild. */
+/* Schriften lokal eingebunden (keine Verbindung zu Google) */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/nunito-sans-300-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/nunito-sans-300-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/nunito-sans-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/nunito-sans-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Open Sans Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(fonts/open-sans-condensed-300-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Open Sans Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(fonts/open-sans-condensed-300-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Open Sans Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/open-sans-condensed-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Open Sans Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/open-sans-condensed-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 :root{
   --bg:#ffffff; --ink:#323644; --ink-soft:#605e5e; --rose:#c59cac; --rose-deep:#8e7180;
   --grey:#d4d4d4; --map-bg:#e4e4e2; --grey-band:#cccccc; --navy:#323644; --nav-active:#769ccd; --foot-ink:#c2c6d0; --line:#323644;
@@ -642,11 +710,14 @@ body.lpop-open{overflow:hidden}
 <p>Datenübertragung im Internet, wie zum Beispiel über E-Mail, kann immer Sicherheitslücken aufweisen. Der komplette Schutz der Daten ist im Internet nicht möglich.</p>
 <div class="gap"></div>
 <p>Hosting</p>
-<p>Diese Webseite wird bei der STRATO AG, Otto-Ostrowski-Straße 7, 10249 Berlin, gehostet. Beim Aufruf der Seite verarbeitet STRATO in unserem Auftrag die technisch notwendigen Daten (siehe Server-Log-Files). Mit STRATO besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung der Webseite (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<p>Diese Webseite wird über GitHub Pages bereitgestellt, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Seite verarbeitet GitHub die technisch notwendigen Daten, insbesondere Ihre IP-Adresse (siehe Server-Log-Files), um die Seite auszuliefern und die Sicherheit des Dienstes zu gewährleisten. Dabei können Daten in die USA übermittelt werden. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert, das nach dem Angemessenheitsbeschluss der EU-Kommission ein angemessenes Datenschutzniveau sicherstellt. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung der Webseite (Art. 6 Abs. 1 lit. f DSGVO). Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+<p>Unsere Domain und unsere E-Mail-Postfächer werden von der STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, bereitgestellt. Wenn Sie uns eine E-Mail schreiben, wird diese über die Server von STRATO empfangen und gespeichert.</p>
 <p>Kontaktformular</p>
 <p>Wenn Sie uns über das Kontaktformular schreiben, werden Ihre Angaben (Name, E-Mail-Adresse, Nachricht) per E-Mail an uns übermittelt und ausschließlich zur Bearbeitung Ihrer Anfrage verwendet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage mit einem Vertrag oder dessen Anbahnung zusammenhängt, im Übrigen unser berechtigtes Interesse an der Beantwortung (Art. 6 Abs. 1 lit. f DSGVO). Die Daten werden gelöscht, sobald die Anfrage erledigt ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+<p>WhatsApp und Instagram</p>
+<p>Auf unserer Webseite verlinken wir auf WhatsApp und Instagram. Erst wenn Sie einen dieser Links anklicken, wird eine Verbindung zum jeweiligen Dienst hergestellt. Wenn Sie uns dort schreiben, verarbeiten WhatsApp Ireland Limited bzw. Meta Platforms Ireland Limited (4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Irland) Ihre Daten nach eigenen Bedingungen; dabei kann eine Übermittlung in die USA stattfinden. Die Nutzung ist freiwillig, alternativ erreichen Sie uns per E-Mail oder Telefon. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO.</p>
 <p>Schriftarten und Karte</p>
-<p>Schriftarten und Kartenausschnitte werden direkt von unserem Server geladen. Es findet dabei keine Verbindung zu Google oder anderen Drittanbietern statt. Das Kartenmaterial stammt von OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL).</p>
+<p>Schriftarten und Kartenausschnitte sind Bestandteil dieser Webseite und werden zusammen mit ihr ausgeliefert. Es findet dabei keine Verbindung zu Google oder anderen Drittanbietern statt. Das Kartenmaterial stammt von OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL).</p>
 <div class="gap"></div>
 <p>Datenschutzerklärung Instagram</p>
 <p>Auf unseren Webseiten werden Funktionen von Instagram verwendet, angeboten von Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland. Inhalte unserer Seiten können mit Ihrem Instagram-Profil verknüpft werden, sofern Sie zeitgleich in Ihrem Instagram-Account eingeloggt sind. Durch Klick auf den Instagram-Button können diese verlinkt werden. Instagram kann dabei die Nutzung unserer Seiten durch Sie registrieren. Als Webseitenbetreiber haben wir keine Informationen darüber, welche Daten übermittel werden und wie diese genutzt werden.</p>
@@ -654,13 +725,14 @@ body.lpop-open{overflow:hidden}
 <p>Auskunft, Löschung, Sperrung</p>
 <p>Zu jedem Zeitpunkt können Sie sich über die personenbezogenen Daten, deren Herkunft und Empfänger und den Nutzen der Datenverarbeitung informieren und unentgeltlich eine Korrektur, Sperrung oder Löschung dieser Daten verlangen. Bitte nutzen Sie dafür die im Impressum angegebenen Kontaktwege. Für weitere Fragen zum Thema stehen wir Ihnen ebenfalls jederzeit zur Verfügung.</p>
 <p>Server-Log-Files</p>
-<p>Der Seiten-Provider erhebt und speichert automatisch Daten in Server-Log Files, die von Ihrem Browser an uns übermittelt werden. Diese Daten enthalten:</p>
-<p>– Browsertyp/ Browserversion</p>
-<p>– Betriebssystem des Rechners</p>
-<p>– Referrer URL</p>
-<p>– Hostname des zugreifenden Rechners</p>
-<p>– Uhrzeit der Serveranfrage</p>
-<p>Diese Daten sind nicht personenbezogen. Es erfolgt keine Zusammenführung dieser Daten mit anderen Datenquellen. Wenn uns konkrete Anhaltspunkte für eine rechtswidrige Nutzung bekannt werden behalten wir uns das Recht vor, diese Daten nachträglich zu überprüfen.</p>
+<p>Beim Aufruf dieser Webseite erhebt unser Hosting-Anbieter GitHub automatisch Informationen, die Ihr Browser übermittelt, und speichert sie in Server-Log-Files. Dazu gehören:</p>
+<p>– IP-Adresse des zugreifenden Geräts</p>
+<p>– Datum und Uhrzeit der Anfrage</p>
+<p>– aufgerufene Seite bzw. Datei</p>
+<p>– Referrer-URL</p>
+<p>– Browsertyp und Browserversion</p>
+<p>– Betriebssystem</p>
+<p>Diese Daten werden benötigt, um die Webseite auszuliefern und Angriffe oder Missbrauch abzuwehren. Wir selbst haben keinen Zugriff auf diese Log-Files und führen sie nicht mit anderen Datenquellen zusammen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
 <p>Cookies</p>
 <p>Viele Internetseiten verwenden Cookies. Cookies sind unschädlich für Ihren Rechner und virenfrei. Sie dienen dazu, Internet-Angebote für die Besucher einer Webseite freundlicher, effektiver und sicherer zu machen. Cookies sind kleine Textdateien, die auf Ihrem Computer abgelegt werden und die Ihr Browser verwendet.</p>
 <p>Wir verwenden in der Regel so genannte „Session-Cookies“. Diese werden nach Verlassen unserer Seite automatisch gelöscht. Andere Cookies bleiben auf Ihrem Computer gespeichert, bis Sie diese löschen. Diese Cookies helfen dabei, Ihren Rechner beim nächsten Besuch wiederzuerkennen.</p>
