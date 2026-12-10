@@ -267,6 +267,8 @@ ul{margin:0;padding-left:1.3em}
 .about-card img{width:100%;height:100%;min-height:340px;object-fit:cover;object-position:62% center;display:block}
 .form-sec{padding-block:64px 84px;scroll-margin-top:12px}
 .form-sec h2{font-size:38px;text-shadow:0 0 .6px currentColor}
+.form-sec .alt-contact{margin:46px 0 18px;font-size:16px}
+.form-sec .alt-contact a{color:inherit}
 .form-sec .sub{font-size:16px;text-shadow:0 0 .4px currentColor;margin:18px 0 62px}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:20px 50px;max-width:770px}
 .col{display:grid;gap:22px;align-content:start}
@@ -550,6 +552,8 @@ body.lpop-open{overflow:hidden}
       <button class="btn send" type="submit">Absenden</button>
       <p class="thanks" id="thanks" role="status" hidden></p>
     </form>
+    <p class="alt-contact">Lieber direkt? Schreiben Sie uns eine E-Mail an <a href="mailto:lilli@eitzert-immobilien.de">lilli@eitzert-immobilien.de</a> oder eine Direktnachricht auf Instagram.</p>
+    <a class="btn-line" href="https://www.instagram.com/eitzert_immobilien/" target="_blank" rel="noopener">Instagram-Nachricht schreiben</a>
   </div>
 </section>
 </main>
@@ -558,7 +562,7 @@ body.lpop-open{overflow:hidden}
   <div class="foot">
     <div>
       <h2>Lilli Eitzert Immobilien<br>Inhaberin Lilli Gladysch</h2>
-      <p>Tel: +49 174 7389539<br>Email: lilli@eitzert-immobilien.de<br>Folgen Sie uns auf <u>Instagram</u></p>
+      <p>Tel: +49 174 7389539<br>Email: lilli@eitzert-immobilien.de<br>Folgen Sie uns auf <a href="https://www.instagram.com/eitzert_immobilien/" target="_blank" rel="noopener" style="color:inherit">Instagram</a></p>
     </div>
     <div>
       <p class="legal"><button type="button" data-pop="impressum" aria-haspopup="dialog">Impressum</button></p>
@@ -755,12 +759,16 @@ function route(){
 }
 addEventListener('hashchange',route);route();
 
-// Formular (im Nachbau ohne Versand)
+// Formular: öffnet das E-Mail-Programm mit vorausgefüllter Nachricht
 document.getElementById('kform').addEventListener('submit',e=>{
  e.preventDefault();const t=document.getElementById('thanks'),m=document.getElementById('f-mail');
  t.hidden=false;
  if(!m.value||!m.checkValidity()){t.textContent='Bitte eine gültige E-Mail-Adresse eintragen.';m.focus();return;}
- t.textContent='Vorschau: In diesem Nachbau wird die Nachricht noch nicht versendet.';
+ const v=id=>document.getElementById(id).value.trim();
+ const name=[v('f-vor'),v('f-nach')].filter(Boolean).join(' ');
+ const body='Name: '+(name||'-')+'\nE-Mail: '+m.value.trim()+'\n\n'+(v('f-msg')||'');
+ location.href='mailto:lilli@eitzert-immobilien.de?subject='+encodeURIComponent('Anfrage über die Webseite'+(name?' von '+name:''))+'&body='+encodeURIComponent(body);
+ t.textContent='Ihr E-Mail-Programm öffnet sich mit Ihrer Nachricht. Bitte dort noch auf Senden klicken. Falls sich nichts öffnet, schreiben Sie uns direkt an lilli@eitzert-immobilien.de oder per Instagram-Nachricht.';
 });
 
 /* Impressum / Datenschutz als Popup wie im Original */
