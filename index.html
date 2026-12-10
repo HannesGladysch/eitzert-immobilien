@@ -267,8 +267,6 @@ ul{margin:0;padding-left:1.3em}
 .about-card img{width:100%;height:100%;min-height:340px;object-fit:cover;object-position:62% center;display:block}
 .form-sec{padding-block:64px 84px;scroll-margin-top:12px}
 .form-sec h2{font-size:38px;text-shadow:0 0 .6px currentColor}
-.form-sec .alt-contact{margin:46px 0 18px;font-size:16px}
-.form-sec .alt-contact a{color:inherit}
 .form-sec .sub{font-size:16px;text-shadow:0 0 .4px currentColor;margin:18px 0 62px}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:20px 50px;max-width:770px}
 .col{display:grid;gap:22px;align-content:start}
@@ -333,6 +331,26 @@ body.lpop-open{overflow:hidden}
   .steps li{gap:16px}
 }
 @media (prefers-reduced-motion:reduce){*,.layer.anim{transition:none!important}}
+/* Kontakt: Direktwege */
+.form-sec .sub{margin-bottom:40px}
+.channels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0 0 76px}
+.ch{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:30px 28px 26px;background:#f7f2f4;color:var(--ink);text-decoration:none;border-top:4px solid var(--rose);transition:transform .2s,box-shadow .2s}
+.ch:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(50,54,68,.13)}
+.ch-ic{width:54px;height:54px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;margin-bottom:8px;transition:background .2s}
+.ch:hover .ch-ic{background:var(--rose-deep)}
+.ch-ic svg{width:26px;height:26px;display:block}
+.ch h3{font-family:var(--f-light);font-size:22px}
+.ch p{font-size:15px;color:var(--ink-soft);overflow-wrap:anywhere}
+.ch .go{margin-top:auto;padding-top:14px;font-family:var(--f-nav);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-deep)}
+.form-head{display:flex;align-items:center;gap:20px;margin:0 0 34px;font-family:var(--f-light);font-size:24px}
+.form-head::after{content:"";flex:1;height:1px;background:var(--grey)}
+@media (max-width:900px){
+  .channels{grid-template-columns:1fr;gap:14px;margin-bottom:56px}
+  .ch{display:grid;grid-template-columns:54px 1fr;column-gap:18px;row-gap:2px;align-items:center;padding:20px}
+  .ch-ic{grid-row:1 / span 3;margin:0}
+  .ch .go{padding-top:4px}
+}
+@media (prefers-reduced-motion:reduce){.ch,.ch:hover{transform:none}}
 </style>
 
 <header class="head">
@@ -541,7 +559,28 @@ body.lpop-open{overflow:hidden}
   </div></div></div>
   <div class="wrap form-sec" id="kontaktformular">
     <h2>Kontakt aufnehmen</h2>
-    <p class="sub">Ich freue mich über eine mögliche Zusammenarbeit.</p>
+    <p class="sub">Ich freue mich über eine mögliche Zusammenarbeit. Schreiben Sie mir, wie es Ihnen am liebsten ist.</p>
+    <div class="channels">
+      <a class="ch" href="mailto:lilli@eitzert-immobilien.de?subject=Anfrage%20%C3%BCber%20die%20Webseite">
+        <span class="ch-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span>
+        <h3>E-Mail</h3>
+        <p>lilli@eitzert-immobilien.de</p>
+        <span class="go">E-Mail schreiben →</span>
+      </a>
+      <a class="ch" href="https://www.instagram.com/eitzert_immobilien/" target="_blank" rel="noopener">
+        <span class="ch-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span>
+        <h3>Instagram</h3>
+        <p>@eitzert_immobilien</p>
+        <span class="go">Direktnachricht senden →</span>
+      </a>
+      <a class="ch" href="https://wa.me/491747389539?text=Hallo%20Frau%20Gladysch%2C%20ich%20habe%20eine%20Anfrage%20%C3%BCber%20Ihre%20Webseite%3A%20" target="_blank" rel="noopener">
+        <span class="ch-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6Z"/><path d="M9.2 8.4c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.2 1.5 2.1 2.7 2.7l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.4-1.4.5-2.1.3-2.6-.8-4.6-2.8-5.4-5.4-.2-.7-.1-1.5.3-2Z" fill="currentColor" stroke="none"/></svg></span>
+        <h3>WhatsApp</h3>
+        <p>+49 174 7389539</p>
+        <span class="go">Chat starten →</span>
+      </a>
+    </div>
+    <h3 class="form-head">Oder nutzen Sie das Kontaktformular</h3>
     <form id="kform" novalidate>
       <div class="col">
         <label for="f-vor">Vorname<input id="f-vor" name="vorname" autocomplete="given-name"></label>
@@ -552,8 +591,6 @@ body.lpop-open{overflow:hidden}
       <button class="btn send" type="submit">Absenden</button>
       <p class="thanks" id="thanks" role="status" hidden></p>
     </form>
-    <p class="alt-contact">Lieber direkt? Schreiben Sie uns eine E-Mail an <a href="mailto:lilli@eitzert-immobilien.de">lilli@eitzert-immobilien.de</a> oder eine Direktnachricht auf Instagram.</p>
-    <a class="btn-line" href="https://www.instagram.com/eitzert_immobilien/" target="_blank" rel="noopener">Instagram-Nachricht schreiben</a>
   </div>
 </section>
 </main>
@@ -768,7 +805,7 @@ document.getElementById('kform').addEventListener('submit',e=>{
  const name=[v('f-vor'),v('f-nach')].filter(Boolean).join(' ');
  const body='Name: '+(name||'-')+'\nE-Mail: '+m.value.trim()+'\n\n'+(v('f-msg')||'');
  location.href='mailto:lilli@eitzert-immobilien.de?subject='+encodeURIComponent('Anfrage über die Webseite'+(name?' von '+name:''))+'&body='+encodeURIComponent(body);
- t.textContent='Ihr E-Mail-Programm öffnet sich mit Ihrer Nachricht. Bitte dort noch auf Senden klicken. Falls sich nichts öffnet, schreiben Sie uns direkt an lilli@eitzert-immobilien.de oder per Instagram-Nachricht.';
+ t.textContent='Ihr E-Mail-Programm öffnet sich mit Ihrer Nachricht. Bitte dort noch auf Senden klicken. Falls sich nichts öffnet, schreiben Sie uns direkt an lilli@eitzert-immobilien.de, per Instagram oder per WhatsApp.';
 });
 
 /* Impressum / Datenschutz als Popup wie im Original */
